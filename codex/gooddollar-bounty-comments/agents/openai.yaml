@@ -1,0 +1,4 @@
+interface:
+  display_name: "GoodDollar Bounty Comments"
+  short_description: "Write GoodDollar bounty claim and handoff comments"
+  default_prompt: "Use this skill to write a GoodDollar bounty claim or handoff comment from a GitHub issue, PR, or local branch."
